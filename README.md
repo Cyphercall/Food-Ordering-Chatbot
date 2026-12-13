@@ -61,7 +61,7 @@ food-ordering-chatbot/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Cyphercall/Food-Ordering-Chatbot
 ```
 
 ### 2. Open the Project
