@@ -50,6 +50,10 @@ food-ordering-chatbot/
 ```
 ##📊 Dashboard Preview
 
+![Food Ordering Chatbot](Screenshot/focscreenshot1.png)
+
+![Food Ordering Chatbot](Screenshot/focscrennshot2.png)
+
 
 
 ## ⚙️ Installation and Setup
