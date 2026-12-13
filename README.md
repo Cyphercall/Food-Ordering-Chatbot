@@ -28,9 +28,6 @@ The application allows customers to explore the restaurant menu, add food items 
 | CSS | User interface design |
 | JavaScript | Interactive functionality |
 
-## Dashboard Preview
-
-
 
 ## 📂 Project Structure
 
@@ -51,6 +48,9 @@ food-ordering-chatbot/
     ├── style.css
     └── app.js
 ```
+##📊 Dashboard Preview
+
+
 
 ## ⚙️ Installation and Setup
 
